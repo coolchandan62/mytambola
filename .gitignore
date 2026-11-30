@@ -1,0 +1,18 @@
+# ── Local secrets & environment config ──
+config.php
+
+# ── Game data (players, tickets, called numbers) ──
+data/
+data/games/*.json
+
+# ── Server-specific rewrite configs ──
+.htaccess
+**/.htaccess
+nginx-pretty-urls.conf
+
+# ── OS / editor junk ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
