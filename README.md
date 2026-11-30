@@ -151,7 +151,7 @@ nginx ignores `.htaccess`. Either keep `.php` in URLs (the app does this automat
 All environment settings live in **`config.php`**, which auto-detects whether you're running **locally** or on your **production host**:
 
 ```php
-$server_hosts = ['utility.webdescent.com', 'www.utility.webdescent.com'];
+$server_hosts = ['your-domain.example', 'www.your-domain.example'];
 ```
 
 Key settings per environment:
